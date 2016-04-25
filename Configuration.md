@@ -12,6 +12,16 @@ Several custom settings that are not available in the base Webcharts library hav
 | endy_col          | End Day                  | Study day of adverse event end(integer)           | AENDY    | Y         |
 | sev_col           | Severity                 | Adverse event severity                            | AESEV    | Y         |
 | rel_col           | Relatedness to Treatment | Adverse event relatedness to treatment            | AEREL    | Y         |
+
+#Custom appearance Settings
+Two additional custom settings, not used for data mapping, are included in this library.
+
+| Parameter           | Default                | Details                                           |
+|---------------------|------------------------|---------------------------------------------------|
+| start_value            | null                   | Specifies a value of `settings.measure_col` to be displayed when the chart is loaded                                                   |
+| missingValues         | ["NA",""]               | An array of values (found in `settings.value_col`) to be ignored when rendering the histogram                                        |
+
+
 ## Overview Chart - Webcharts Settings 
 
 The following Webcharts settings are provided by default, but can be overwritten by the user when initializing the chart. Additional documentation for each setting is available in the [Webcharts wiki](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) 
