@@ -5,36 +5,29 @@ ae-results-over-time is a JavaScript library, built using Webcharts ([1](https:/
 #Typical Usage
 A typical chart created with ae-timelines looks like this when it is first loaded: 
 
-![Summary View](https://github.com/RhoInc/ae-timelines/wiki/img/summary.png)
-
-Clicking on an individual participant id (a label on the y-axis) opens a participant view like this: 
-![Detail View](https://github.com/RhoInc/ae-timelines/wiki/img/detail.png)
+![Example](https://github.com/RhoInc/safety-results-over-time/wiki/img/example.PNG)
 
 The code to initialize the chart looks like this: 
 
 ```javascript
 
-var div = 'body';
-var settings = {
-        legend: {
-            order: ['MILD', 'MODERATE', 'SEVERE', 'NA'],
-            location:"right"
-        },
-        colors: ['green', '#ffff33', 'red', '#444'],
-        stdy_col: 'AESTDY', //Overwrites default AdAM value
-        endy_col: 'AEENDY', //Overwrites default AdAM value
-        date_format:"%Y-%m-%d" //Overwrites default value
+    var div = 'body';
+    var settings = {       
+        time_col: "VISITDY",
+        measure_col: "test",
+        value_col: "stresn",
+        unit_col: "stresu"
     };
 
-    var dataFile = 'ae_explorer.csv';
+    var dataFile = 'labs_vitals.csv';
     d3.csv(dataFile, function (data){
-        var plot = aeTimelines(div, settings).init(data);
+        safetyResultsOverTime(div, settings).init(data);
     });
 ```
 
-Click [here](https://bl.ocks.org/jwildfire/raw/9865b8e7761f28a8a1557622d93ffbde/) to open an interactive version of the chart shown here. 
+Click [here]() _coming soon_ to open an interactive version of the chart shown here. 
 
 #Examples
 
-- [Timeline using Sample Data](https://bl.ocks.org/jwildfire/raw/9865b8e7761f28a8a1557622d93ffbde/)
+- [Results over Time chart using Sample Data]() _coming soon_
 
