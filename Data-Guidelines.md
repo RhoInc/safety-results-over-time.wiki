@@ -1,1 +1,2 @@
 # Data Guidelines
+Adverse event timelines are initialized using json data files matching the format created by [d3.csv()](https://github.com/mbostock/d3/wiki/CSV). The chart is configured to use the AdAM Adverse Event data standard by default, but can be customized to work with any data set contains one row per adverse event, and includes the required columns shown [here](Configuration#overview-chart---custom-data-mappings). 
