@@ -1,25 +1,29 @@
 # Chart Settings
 ## Overview Chart - Custom Data Mappings
-Several custom settings that are not available in the base Webcharts library have been added to the AE timeline chart to facilitate data mapping. Default values are provided to map data from the AdAM Adverse Event data standard to the Webcharts configuration object. The defaults can be overwritten to use other data standards by the user when initializing a chart.
+Several custom settings that are not available in the base Webcharts library have been added to the Test Results Over Time chart to facilitate data mapping. Default values are provided to map data from the AdAM Adverse Event data standard to the Webcharts configuration object. The defaults can be overwritten to use other data standards by the user when initializing a chart.
 
-| settings variable | Variable                 | Description                                       | Default  | Required? |
-|-------------------|--------------------------|---------------------------------------------------|----------|-----------|
-| id_col            | Participant ID           | Unique participant identifier                     | USUBJID  | Y         |
-| seq_col           | Adverse Event ID         | Unique sequence identifier for each adverse event | AESEQ    | Y         |
-| soc_col           | System Organ Class       | High level classification by system organ class   | AEBODSYS | Y         |
-| term_col          | Preferred Term           | Low level classification by preferred term        | AETERM   | Y         |
-| stdy_col          | Start Day                | Study day of adverse event start (integer)        | ASTDY    | Y         |
-| endy_col          | End Day                  | Study day of adverse event end(integer)           | AENDY    | Y         |
-| sev_col           | Severity                 | Adverse event severity                            | AESEV    | Y         |
-| rel_col           | Relatedness to Treatment | Adverse event relatedness to treatment            | AEREL    | Y         |
+| Settings Variable | Variable            | Description                                   | Default | Required? |
+|-------------------|---------------------|-----------------------------------------------|---------|-----------|
+| id_col            | Participant ID      | Unique participant identifier                 | USUBJID | Y         |
+| time_col          | Measure Timing      | Timing of collection                          | VISITN  | Y         |
+| measure_col       | Measure             | Name of measure                               | TEST    | Y         |
+| value_col         | Value               | Value of measure                              | STRESN  | Y         |
+| unit_col          | Unit                | Unit of measure                               | STRESU  | Y         |
+| normal_col_low    | Normal Range - Low  | Lower limit of expected measure normal values | STRNLO  |           |
+| normal_col_high   | Normal Range - High | Upper limit of expected measure normal values | STRNHI  |           |
+| sex_col           | Sex                 | Participant sex                               | SEX     | Y         |
+| race_col          | Race                | Participant race                              | RACE    | Y         |
 
 #Custom appearance Settings
 Two additional custom settings, not used for data mapping, are included in this library.
 
-| Parameter           | Default                | Details                                           |
-|---------------------|------------------------|---------------------------------------------------|
-| start_value            | null                   | Specifies a value of `settings.measure_col` to be displayed when the chart is loaded                                                   |
-| missingValues         | ["NA",""]               | An array of values (found in `settings.value_col`) to be ignored when rendering the histogram                                        |
+| Parameter     | Default   | Details                                                                                       |
+|---------------|-----------|-----------------------------------------------------------------------------------------------|
+| start_value   | null      | Specifies a value of `settings.measure_col` to be displayed when the chart is loaded          |
+| rotateX       | true      |                                                                                               |
+| missingValues | ["NA",""] | An array of values (found in `settings.value_col`) to be ignored when rendering the histogram |
+| boxplots      | true      |                                                                                               |
+| violins       | false     |                                                                                               |
 
 
 ## Overview Chart - Webcharts Settings 
