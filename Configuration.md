@@ -59,7 +59,7 @@ The following Webcharts settings are provided by default, but can be overwritten
 
                                                                                                            
 ## Overview Chart - Controls
-Default controls. The filters are automatically populated using the custom data mappings defined above. 
+Default controls are based on columns established in the [custom data mappings](Configuration#custom-data-mappings). 
 
 
 | Control Type | Column/Setting          | Control Object                                                                                                                          |
