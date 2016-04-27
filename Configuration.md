@@ -30,8 +30,32 @@ Two additional custom settings, not used for data mapping, are included in this 
 
 The following Webcharts settings are provided by default, but can be overwritten by the user when initializing the chart. Additional documentation for each setting is available in the [Webcharts wiki](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) 
 
-
-
+| Parameter           | Default                                                 | Details                                         |
+|---------------------|---------------------------------------------------------|-------------------------------------------------|
+| x.column            | _See details_                                           | Synced to current value of `settings.time_col`  |
+| x.type              | "ordinal"                                               |                                                 |
+| x.label             | null                                                    |                                                 |
+| x.sort              | "alphabetical-ascending"                                |                                                 |
+| x.behavior          | flex                                                    |                                                 |
+| x.tickAttr          | null                                                    |                                                 |
+| y.column            | _See details_                                           | Synced to current value of `settings.value_col` |
+| y.stat              | "mean"                                                  |                                                 |
+| y.type              | "linear"                                                |                                                 |
+| y.label             | "Value                                                  |                                                 |
+| y.behavior          | "flex"                                                  |                                                 |
+| y.format            | "0.2f"                                                  |                                                 |
+| legend.mark         | "square"                                                |                                                 |
+| legend.label        | "cohort"                                                |                                                 |
+| marks[0].type       | "line"                                                  |                                                 |
+| marks[0].per        | "all"                                                   |                                                 |
+| marks[0].attributes | {'stroke-width': 2, stroke-opacity': 1,"display":"none" |                                                 |
+| legend.label        | ' '                                                     |                                                 |
+| color_by            | 'ALL'                                                   |                                                 |
+| resizeable          | false                                                   |                                                 |
+| height              | 500                                                     |                                                 |
+| range_band          | 20                                                      |                                                 |
+| margin              | {bottom:50}                                             |                                                 |
+| gridlines           | 'xy'                                                    |                                                 |
 
                                                                                                            
 ## Overview Chart - Controls
