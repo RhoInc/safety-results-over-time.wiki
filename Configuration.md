@@ -25,7 +25,7 @@ Two additional custom settings, not used for data mapping, are included in this 
 | violins       | false     |                                                                                               |
 
 
-## Overview Chart - Webcharts Settings 
+# Webcharts Settings 
 
 The following Webcharts settings are provided by default, but can be overwritten by the user when initializing the chart. Additional documentation for each setting is available in the [Webcharts wiki](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) 
 
@@ -57,7 +57,7 @@ The following Webcharts settings are provided by default, but can be overwritten
 | gridlines           | 'xy'                                                    |                                                 |
 
                                                                                                            
-## Overview Chart - Controls
+# Controls
 Default controls are based on columns established in the [custom data mappings](Configuration#custom-data-mappings). 
 
 
