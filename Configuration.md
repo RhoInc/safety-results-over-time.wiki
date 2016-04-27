@@ -1,5 +1,4 @@
-# Chart Settings
-## Custom Data Mappings
+# Custom Data Mappings
 Several custom settings that are not available in the base Webcharts library have been added to the Test Results Over Time chart to facilitate data mapping. Default values are provided to map data from the AdAM Adverse Event data standard to the Webcharts configuration object. The defaults can be overwritten to use other data standards by the user when initializing a chart.
 
 | Settings Variable | Variable            | Description                                   | Default | Required? |
