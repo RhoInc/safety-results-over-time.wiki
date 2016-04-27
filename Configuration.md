@@ -62,39 +62,10 @@ The following Webcharts settings are provided by default, but can be overwritten
 Default controls. The filters are automatically populated using the custom data mappings defined above. 
 
 
-| Control Type | Column/Setting       | Control Object                                                                                                             |
-|--------------|----------------------|----------------------------------------------------------------------------------------------------------------------------|
-| Setting      | y.sort               | {label: "Sort Ptcpts", type: "dropdown", option: "y.sort", values: ["earliest", "alphabetical-descending"], require: true} |
-| Filter       | `settings.sev_col`             | {label: "AEBODSYS", type: "subsetter"}                                                              |
-| Filter       | `settings.id_col`           | {label: "Subject ID", type: "subsetter"}                                                             |
-| Filter       | `settings.rel_col` | {label: "Related to Treatment", type: "subsetter"}                                                     |
-| Filter       | `settings.sev_col`            | {label: "Severity", type: "subsetter",  multiple: true}                                                 |
-
-## Details Chart - Settings
-
-The timeline created in the details view is a standard webchart, with settings as follows. 
-
-| Parameter           | Default                                               | Details |
-|---------------------|-------------------------------------------------------|---------|
-| x.label             | ''                                                    |         |
-| x.type              | 'linear'                                              |         |
-| x.column            | 'wc_value'                                            |         |
-| y.label             | ''                                                    |         |
-| y.sort              | 'alphabetical-descending'                             |         |
-| y.type              | 'ordinal'                                             |         |
-| y.column            | _See Details_                                         |Synced to current value of `settings.seq_col |
-| marks[0].type       | 'line'                                                |         |
-| marks[0].per        | _See details_                                           | Synced to current value of `[settings.seq_col]` |
-| marks[0].attributes | attributes:{'stroke-width': 5, 'stroke-opacity': .8 } |         |
-| marks[1].type       | 'circle'                                              |         |
-| marks[1].per        | _See details_                                           | Synced to current value of `[settings.seq_col, wc_value]` |
-| color_by            | _See details_                                               |Synced to current value of `settings.sev_col`         |
-| colors              | ['#66bd63', '#fdae61', '#d73027', '#6e016b']          |         |
-| legend.mark         | 'circle'                                              |         |
-| legend.label        | 'severity'                                            |         |
-| legend.date_format  | '%d%b%Y:%X'                                           |         |
-| transitions         | false                                                 |         |
-| max_width           | 1000                                                  |         |
-| gridlines           | "y"                                                   |         |
-| no_text_size        | false                                                 |         |
-| range_band          | 28           
+| Control Type | Column/Setting          | Control Object                                                                                                                          |
+|--------------|-------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
+| Filter       | 'settings.measure_col'  | {label: "Measure", value_col: null, type: "subsetter", start: null}                                                                     |
+| Setting      | marks.0.per.0, color_by | {label: "Group", options: ["marks.0.per.0, "color_by"], type: "dropdown", values: ["ALL"], start: "ALL"                                 |
+| Setting      | x.behavior              | {label: "Hide visits with no data", option: "x-behavior", type: "radio", require: true, values: ['flex', 'raw'], rebels: ['Yes', "No"]} |
+| Setting      | violins                 | {label: "Violin Plots", option: "violins", type: "checkbox", inline: true}                                                              |
+| Setting      | boxplots                | {label: "Box Plots", option: "boxplots", type: "checkbox", inline: true}                                                                |                                          |
