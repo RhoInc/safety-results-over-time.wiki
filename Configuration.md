@@ -10,8 +10,7 @@ Several custom settings that are not available in the base Webcharts library hav
 | unit_col          | Unit                | Unit of measure                               | STRESU  | Y         |
 | normal_col_low    | Normal Range - Low  | Lower limit of expected measure normal values | STRNLO  |           |
 | normal_col_high   | Normal Range - High | Upper limit of expected measure normal values | STRNHI  |           |
-| sex_col           | Sex                 | Participant sex                               | SEX     | Y         |
-| race_col          | Race                | Participant race                              | RACE    | Y         |
+| group_cols        | Group variables     | Columns defining subpopulations of interest   | [SEX, RACE] | Y         |
 
 #Custom appearance Settings
 Two additional custom settings, not used for data mapping, are included in this library.
@@ -19,10 +18,10 @@ Two additional custom settings, not used for data mapping, are included in this 
 | Parameter     | Default   | Details                                                                                       |
 |---------------|-----------|-----------------------------------------------------------------------------------------------|
 | start_value   | null      | Specifies a value of `settings.measure_col` to be displayed when the chart is loaded          |
-| rotateX       | true      |                                                                                               |
-| missingValues | ["NA",""] | An array of values (found in `settings.value_col`) to be ignored when rendering the histogram |
-| boxplots      | true      |                                                                                               |
-| violins       | false     |                                                                                               |
+| rotateX       | true      | Flag indicating whether to rotate the x axis labels                                                                                              |
+| missingValues | ["NA",""] | An array of values (found in `settings.value_col`) to be ignored when rendering the chart |
+| boxplots      | true      | Flag indicating whether to render boxplots                                                                                              |
+| violins       | false     | Flag indicating whether to render violin plots                                                                                              |
 
 
 # Webcharts Settings 
@@ -35,7 +34,7 @@ The following Webcharts settings are provided by default, but can be overwritten
 | x.type              | "ordinal"                                               |                                                 |
 | x.label             | null                                                    |                                                 |
 | x.sort              | "alphabetical-ascending"                                |                                                 |
-| x.behavior          | flex                                                    |                                                 |
+| x.behavior          | "flex"                                                  |                                                 |
 | x.tickAttr          | null                                                    |                                                 |
 | y.column            | _See details_                                           | Synced to current value of `settings.value_col` |
 | y.stat              | "mean"                                                  |                                                 |
@@ -46,8 +45,8 @@ The following Webcharts settings are provided by default, but can be overwritten
 | legend.mark         | "square"                                                |                                                 |
 | legend.label        | "cohort"                                                |                                                 |
 | marks[0].type       | "line"                                                  |                                                 |
-| marks[0].per        | "all"                                                   |                                                 |
-| marks[0].attributes | {'stroke-width': 2, stroke-opacity': 1,"display":"none" |                                                 |
+| marks[0].per        | ["All"]                                                 |                                                 |
+| marks[0].attributes | {"stroke-width": 2, "stroke-opacity": 1,"display":"none"} |                                                 |
 | legend.label        | ' '                                                     |                                                 |
 | color_by            | 'ALL'                                                   |                                                 |
 | resizeable          | false                                                   |                                                 |
