@@ -3,7 +3,7 @@ ae-results-over-time is a JavaScript library, built using Webcharts ([1](https:/
 
 
 #Typical Usage
-A typical chart created with ae-timelines looks like this when it is first loaded: 
+A typical chart created with ae-results-over-time looks like this when it is first loaded: 
 
 ![Example](https://github.com/RhoInc/safety-results-over-time/wiki/img/example.PNG)
 
