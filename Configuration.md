@@ -62,8 +62,8 @@ Default controls are based on columns established in the [custom data mappings](
 
 | Control Type | Column/Setting          | Control Object                                                                                                                          |
 |--------------|-------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
-| Filter       | 'settings.measure_col'  | {label: "Measure", value_col: null, type: "subsetter", start: null}                                                                     |
-| Setting      | marks.0.per.0, color_by | {label: "Group", options: ["marks.0.per.0, "color_by"], type: "dropdown", values: ["ALL"], start: "ALL"                                 |
-| Setting      | x.behavior              | {label: "Hide visits with no data", option: "x-behavior", type: "radio", require: true, values: ['flex', 'raw'], rebels: ['Yes', "No"]} |
-| Setting      | violins                 | {label: "Violin Plots", option: "violins", type: "checkbox", inline: true}                                                              |
-| Setting      | boxplots                | {label: "Box Plots", option: "boxplots", type: "checkbox", inline: true}                                                                |                                          |
+| Filter       | `settings.measure_col`  | {label: "Measure", value_col: null, type: "subsetter", start: null}                                                                     |
+| Setting      |`marks.0.per.0, color_by` | {label: "Group", options: ["marks.0.per.0, "color_by"], type: "dropdown", values: ["ALL"], start: "ALL"                                 |
+| Setting      | `x.behavior`              | {label: "Hide visits with no data", option: "x-behavior", type: "radio", require: true, values: ['flex', 'raw'], rebels: ['Yes', "No"]} |
+| Setting      | `settings.violins`                 | {label: "Violin Plots", option: "violins", type: "checkbox", inline: true}                                                              |
+| Setting      | `settings.boxplots`                | {label: "Box Plots", option: "boxplots", type: "checkbox", inline: true}                                                                |                                          |
