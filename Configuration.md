@@ -13,7 +13,7 @@ Several custom settings that are not available in the base Webcharts library hav
 | group_cols        | Group variables     | Columns defining subpopulations of interest   | [SEX, RACE] | Y         |
 
 #Custom appearance Settings
-Two additional custom settings, not used for data mapping, are included in this library.
+Five additional custom settings, not used for data mapping, are included in this library.
 
 | Parameter     | Default   | Details                                                                                       |
 |---------------|-----------|-----------------------------------------------------------------------------------------------|
