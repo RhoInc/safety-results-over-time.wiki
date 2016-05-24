@@ -25,9 +25,8 @@ The code to initialize the chart looks like this:
     });
 ```
 
-Click [here]() _coming soon_ to open an interactive version of the chart shown here. 
+Click [here](http://bl.ocks.org/jwildfire/6387ba776f2f0d839e494db31775182a) to open an interactive version of the chart shown here. 
 
 #Examples
 
-- [Results over Time chart using Sample Data]() _coming soon_
-
+- [Results over Time chart using Sample Data](http://bl.ocks.org/jwildfire/6387ba776f2f0d839e494db31775182a) 
