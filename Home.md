@@ -30,3 +30,4 @@ Click [here](http://bl.ocks.org/jwildfire/6387ba776f2f0d839e494db31775182a) to o
 #Examples
 
 - [Results over Time chart using Sample Data](http://bl.ocks.org/jwildfire/6387ba776f2f0d839e494db31775182a) 
+- [Results over Time chart for ChartFoundry](http://bl.ocks.org/jwildfire/0bb966241f5b942a217d7268c92a223c) 
