@@ -15,8 +15,7 @@ Users can:
 * Remove box plots from the chart
 * View violin plots in the chart
 * Remove violin plots in the chart
-
-Filter the shift plot for selected criteria, and see an updated chart (optional)
+* Filter the shift plot for selected criteria, and see an updated chart (optional)
 
 A typical chart created with safety-results-over-time looks like this:
 
