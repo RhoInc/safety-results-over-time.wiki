@@ -9,7 +9,7 @@ The chart can be configured to have any number of data filters. Each specified f
 ## Total Participants Shown
 Displayed under the header, this statement provides the total number of participants in the data set in integers as well as the percentage of participants shown to one decimal place. In the default view, all participant data is included in the chart, or 100%, unless the project team requests otherwise. When filters are used, the data shown in the histogram is manipulated and the number of participant records shown at the top of the page may increase or decrease, depending on the variable selected. 
 	
-## Linear or Log y-axis
+## Change y-axis
 The chart contains a toggle that controls the display of the y-axis. Users can either view the y-axis data on a linear scale or a logarithmic scale. The y-axis displays the measure value at a given data point and manipulating it changes the scale associated with the reported measure values. Either linear or log can be chosen for a given measure, but the chart default is to show the y-axis on a linear scale.
 	
 ## Hide visits with no data
