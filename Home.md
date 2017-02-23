@@ -70,9 +70,8 @@ The chart can be configured to facilitate non-standard data formats and to alter
 
 ```
 
-Click [here](http://bl.ocks.org/jwildfire/5633141e5b73e8521b719ac0a2f8d24f) to open an interactive example of the Safety Results over Time.
+Click [here](https://rhoinc.github.io/viz-library/examples/0008-safetyExplorer-default/safety-results-over-time/) to open an interactive example of the Safety Results over Time.
 
 # Examples
 
-- [Results over Time chart using Sample Data](http://bl.ocks.org/jwildfire/6387ba776f2f0d839e494db31775182a) 
-- [Results over Time chart for ChartFoundry](http://bl.ocks.org/jwildfire/0bb966241f5b942a217d7268c92a223c) 
+- [Results over Time chart using Sample Data](https://rhoinc.github.io/viz-library/examples/0008-safetyExplorer-default/safety-results-over-time/) 
