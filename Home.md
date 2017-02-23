@@ -5,6 +5,19 @@ Users can view any outcome in the data and stratify that outcome by, for example
 The library expects an [ADaM-esque data structure](https://www.cdisc.org/system/files/members/standard/foundational/adam/analysis_data_model_v2.1.pdf) by default but can be customized to use any dataset that is one row per participant per timepoint per measure.
 Full details about chart configuration are [here](Configuration).
 
+Users can:
+See the chart compare lab and vital sign values at different time points
+See the number and percentage of participants displayed in the current view (updates with each user interaction)
+Change the measure of interest, and see an updated chart
+Change the y-axis scale to based on linear or logarithmic values
+Hide visits that do not include data
+View box plots within the chart
+Remove box plots from the chart
+View violin plots in the chart
+Remove violin plots in the chart
+
+Filter the shift plot for selected criteria, and see an updated chart (optional)
+
 A typical chart created with safety-results-over-time looks like this:
 
 ![Example](https://github.com/RhoInc/safety-results-over-time/wiki/img/default.PNG)
