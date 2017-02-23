@@ -5,7 +5,7 @@ Users can view any outcome in the data and stratify that outcome by, for example
 The library expects an [ADaM-esque data structure](https://www.cdisc.org/system/files/members/standard/foundational/adam/analysis_data_model_v2.1.pdf) by default but can be customized to use any dataset that is one row per participant per timepoint per measure.
 Full details about chart configuration are [here](Configuration).
 
-Users can:
+Users can interact with the display in real time to:
 * See the chart compare lab and vital sign values at different time points
 * See the number and percentage of participants displayed in the current view (updates with each user interaction)
 * Change the measure of interest, and see an updated chart
