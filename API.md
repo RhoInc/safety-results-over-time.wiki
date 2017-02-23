@@ -1,5 +1,6 @@
-## safetyResultsOverTime(element, settings)
-A factory to create custom [Webchart chart](https://github.com/RhoInc/Webcharts/wiki/Chart) objects.
+# safetyResultsOverTime(element, settings)
+
+a factory to create a custom [Webcharts chart](https://github.com/RhoInc/Webcharts/wiki/Chart) object
 
 **returns:** [`chart`](https://github.com/RhoInc/Webcharts/wiki/Chart)
 

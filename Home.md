@@ -1,33 +1,66 @@
-#Overview
-ae-results-over-time is a JavaScript library, built using Webcharts ([1](https://github.com/RhoInc/Webcharts), [2](https://github.com/RhoInc/webcharts-wrapper-boilerplate)), that creates a chart showing population averages for lab measures, vital signs and other related measures during the course of a clinical trial. The chart uses the AdAM data standards by default, but can be customized to use any data set that is one record per measurement. Full details about chart configuration are [here](Configuration).
+# Overview
 
+safety-results-over-time is a JavaScript library built using Webcharts ([1](https://github.com/RhoInc/Webcharts), [2](https://github.com/RhoInc/webcharts-wrapper-boilerplate)) that allows users to view summaries of clinical outcomes such as lab results and vital signs over time.
+Users can view any outcome in the data and stratify that outcome by, for example, sex or treatment; the full functionality is described [here](https://github.com/RhoInc/safety-results-over-time/wiki/User-Requirements).
+The library expects an [ADaM-esque data structure](https://www.cdisc.org/system/files/members/standard/foundational/adam/analysis_data_model_v2.1.pdf) by default but can be customized to use any dataset that is one row per participant per timepoint per measure.
+Full details about chart configuration are [here](Configuration).
 
-#Typical Usage
-A typical chart created with ae-results-over-time looks like this when it is first loaded: 
+A typical chart created with safety-results-over-time looks like this:
 
-![Example](https://github.com/RhoInc/safety-results-over-time/wiki/img/example.PNG)
+![Example](https://github.com/RhoInc/safety-results-over-time/wiki/img/default.PNG)
+
+Users can specify grouping variables and overlay violin plots:
+
+![Example](https://github.com/RhoInc/safety-results-over-time/wiki/img/customized.PNG)
+
+# Typical Usage
 
 The code to initialize the chart looks like this: 
 
 ```javascript
 
-    var div = 'body';
-    var settings = {       
-        time_col: "VISITDY",
-        measure_col: "test",
-        value_col: "stresn",
-        unit_col: "stresu"
-    };
-
-    var dataFile = 'labs_vitals.csv';
-    d3.csv(dataFile, function (data){
-        safetyResultsOverTime(div, settings).init(data);
+    d3.csv('ADBDS.csv', function(data) {
+        safetyResultsOverTime('body', {}).init(data);
     });
+
 ```
 
-Click [here](http://bl.ocks.org/jwildfire/6387ba776f2f0d839e494db31775182a) to open an interactive version of the chart shown here. 
+The chart can be configured to facilitate non-standard data formats and to alter the chart itself. Overwrite the defaults with a custom settings object like so:
 
-#Examples
+```javascript
+
+    let settings = {
+        time_settings: {
+            value_col: 'AVISIT',
+            type: 'ordinal',
+            label: 'Visit',
+            rotate_tick_labels: true,
+            vertical_space: 100},
+        measure_col: 'PARAM',
+        value_col: 'AVAL',
+        normal_col_low: 'ANRLO',
+        normal_col_high: 'ANRHI',
+        groups: [
+            {value_col: 'TRT01P', label: 'Treatment Group'},
+            {value_col: 'SEX', label: 'Sex'},
+            {value_col: 'RACE', label: 'Race'}],
+            ],
+        filters: [
+            {value_col: 'TRT01P', label: 'Treatment Group'},
+            {value_col: 'SEX', label: 'Sex'},
+            {value_col: 'RACE', label: 'Race'}],
+        violins: true
+        };
+
+    d3.csv('ADBDS.csv', function(data) {
+        safetyResultsOverTime('body', settings).init(data);
+    });
+
+```
+
+Click [here](http://bl.ocks.org/jwildfire/5633141e5b73e8521b719ac0a2f8d24f) to open an interactive example of the Safety Results over Time.
+
+# Examples
 
 - [Results over Time chart using Sample Data](http://bl.ocks.org/jwildfire/6387ba776f2f0d839e494db31775182a) 
 - [Results over Time chart for ChartFoundry](http://bl.ocks.org/jwildfire/0bb966241f5b942a217d7268c92a223c) 
