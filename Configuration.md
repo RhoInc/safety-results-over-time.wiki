@@ -54,7 +54,7 @@ field in the `data` object containing the timing of the measure
 
 x-axis label
 
-**default:** `'Study Day'`, `'Visit Number'`, `'Visit'`
+**default:**  `'Visit Number'`
 
 
 
