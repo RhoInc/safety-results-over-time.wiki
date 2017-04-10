@@ -49,7 +49,7 @@ field in the `data` object containing the timing of the measure
 
 
 
-### time_cols[].label
+### time_settings[].label
 `string`
 
 x-axis label
@@ -67,7 +67,7 @@ x-axis order
 
 
 
-### time_cols[].rotate_tick_labels
+### time_settings[].rotate_tick_labels
 `boolean`
 
 rotate x-axis tick labels 45°?
@@ -76,7 +76,7 @@ rotate x-axis tick labels 45°?
 
 
 
-### time_cols[].vertical_space
+### time_settings[].vertical_space
 `number`
 
 vertical offset to from bottom of chart to create space for rotated tick labels
