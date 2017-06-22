@@ -16,7 +16,6 @@ Users can interact with the display in real time to:
 * See the chart compare lab and vital sign values at different time points
 * See the number and percentage of participants displayed in the current view (updates with each user interaction)
 * Change the measure of interest, and see an updated chart
-* Change the y-axis scale to based on linear or logarithmic values
 * Hide visits that do not include data
 * View box plots within the chart
 * Remove box plots from the chart
