@@ -69,8 +69,8 @@ The chart can be configured to facilitate non-standard data formats and to alter
 
 ```
 
-Click [here](https://rhoinc.github.io/viz-library/examples/0008-safetyExplorer-default/safety-results-over-time/) to open an interactive example of the Safety Results over Time.
+Click [here](https://rhoinc.github.io/viz-library/examples/0008-safetyExplorer-default/safety-results-over-time/) to open an interactive example of the Safety Results Over Time.
 
 # Examples
 
-- [Results over Time chart using Sample Data](https://rhoinc.github.io/viz-library/examples/0008-safetyExplorer-default/safety-results-over-time/) 
+- [Results Over Time chart using Sample Data](https://rhoinc.github.io/viz-library/examples/0008-safetyExplorer-default/safety-results-over-time/) 
