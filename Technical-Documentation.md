@@ -31,4 +31,6 @@ The chart includes violin plots to show the data distribution for a given measur
 - Confirm that selecting the box plot option causes box plots to appear around the data ranges
 - Confirm that the # of enrolled/randomized participants is visible at the top of the page
 - Confirm that hovering over a plot displays information about the data (N, Min, Median, etc.)
-- Confirm that y-axis controls work as expected. Typing in a number into either the lower limit or upper limit control updates the y-axis domain accordingly. The lower limit cannot be equal to or greater than the upper limit. The upper limit cannot be equal to or less than the lower limit. The reset button resets the y-axis to the minimum and maximum values in the data.
+- Confirm that typing in a number into either the lower limit or upper limit control updates the y-axis domain accordingly.
+- Confirm that the lower limit cannot be equal to or greater than the upper limit and the upper limit cannot be equal to or less than the lower limit. Entering this condition should cause the limits to flip automatically and always have the larger limit as the Upper Limit.
+- Confirm that the Reset Limits button resets the y-axis to the minimum and maximum values in the data.
