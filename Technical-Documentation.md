@@ -24,10 +24,11 @@ The chart includes box and whisker plots to show the data distribution for a giv
 The chart includes violin plots to show the data distribution for a given measure. These plots show the data distribution for a data measure and can be added to the chart by clicking the box to the right of the Violin plots text located above the chart. To take the plots away, the user can uncheck the box by clicking in it again. The box is not checked by default, so the violin plots do not appear when the chart is rendered.
 
 ## Regression Tests
-- Confirm that the filters are working as expected (Measure, Group): selecting a variable changes the plot values
+- Confirm that the filters are working as expected (Measure, Group): selecting a variable changes the plot values. Customize the chart to add the Group filter: {"groups":["SEX","RACE"]}
 - Confirm that "Hide visits with no data" can be turned off and hides superfluous data when "no" is selected
 - Confirm that "Hide visits with no data" can be turned on and removes the visits with no data when "yes" is selected
 - Confirm that selecting the violin plot option causes violin plots to appear around the data ranges
 - Confirm that selecting the box plot option causes box plots to appear around the data ranges
 - Confirm that the # of enrolled/randomized participants is visible at the top of the page
 - Confirm that hovering over a plot displays information about the data (N, Min, Median, etc.)
+- Confirm that y-axis controls work as expected. Typing in a number into either the lower limit or upper limit control updates the y-axis domain accordingly. The lower limit cannot be equal to or greater than the upper limit. The upper limit cannot be equal to or less than the lower limit. The reset button resets the y-axis to the minimum and maximum values in the data.
