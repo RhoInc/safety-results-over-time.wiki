@@ -25,7 +25,7 @@ The chart includes violin plots to show the data distribution for a given measur
 
 ## Regression Tests
 - Confirm that the filters are working as expected (Measure, Group): selecting a variable changes the plot values. Customize the chart to add the Group filter: {"groups":["SEX","RACE"]}
-- Confirm that "Hide visits with no data" can be turned off and hides superfluous data when "no" is selected
+- Confirm that "Hide visits with no data" can be turned off so that visits with no data are shown in the chart when "no" is selected
 - Confirm that "Hide visits with no data" can be turned on and removes the visits with no data when "yes" is selected
 - Confirm that selecting the violin plot option causes violin plots to appear around the data ranges
 - Confirm that selecting the box plot option causes box plots to appear around the data ranges
