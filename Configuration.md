@@ -220,74 +220,39 @@ an array of strings that identify unscheduled visits; overrides unscheduled_visi
 The sections below describe each Webcharts setting as of version 2.2.0.
 
 ```
-{
-    x: {
-
+{    x: {
         column: null, // set in syncSettings()
-
         type: 'ordinal',
-
         label: null,
-
         behavior: 'flex',
-
         sort: 'alphabetical-ascending',
-
         tickAttr: null
-
     },
-
     y: {
-
         column: null, // set in syncSettings()
-
         type: 'linear',
-
         label: null,
-
         behavior: 'flex',
-
         stat: 'mean',
-
         format: '0.2f'
-
     },
-
     marks: [
-
         {
-
             type: 'line',
-
             per: null, // set in syncSettings()
-
             attributes: {
-
                 'stroke-width': 2,
-
                 'stroke-opacity': 1,
-
                 display: 'none'
-
             }
-
         }
-
     ],
-
     legend: {
-
         mark: 'square'
-
     },
-
     color_by: null, // set in syncSettings()
-
     resizable: true,
-
     gridlines: 'y',
-
     aspect: 3
-
 }
 ```
