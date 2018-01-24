@@ -1,5 +1,3 @@
-# Overview
-
 The most straightforward way to customize the Safety Results Over Time is by using a configuration object whose properties describe the behavior and appearance of the chart.
 Since the Safety Results Over Time is a Webcharts `chart` object, many default Webcharts settings are set in the [defaultSettings.js file](https://github.com/RhoInc/safety-results-over-time/blob/master/src/defaultSettings.js) as [described below](#Webcharts-Settings).
 Refer to the [Webcharts documentation](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) for more details on these settings. 
@@ -8,215 +6,218 @@ In addition to the standard Webcharts settings several custom settings not avail
 These custom settings are described in detail below.
 All defaults can be overwritten by users.
 
+The sections below describe each safety-results-over-time setting as of version 2.2.0.
 
-
-
-
-
-
-# config
-`object`
-
-an object whose properties describe the chart in its entirety, including axes, labels, marks to be drawn, etc.
-
-
-
-
-
-## config.id_col
+# settings.id_col
 `string`
 
-field in the `data` object containing the unique ID for the participant
+unique identifier variable name
 
 **default:** `"USUBJID"`
 
 
 
-
-## config.time_settings
+# settings.time_settings
 `object`
 
-x-axis specification
+visit metadata
 
-
-
-### time_settings.value_col
+## settings.time_settings.value_col
 `string`
 
-field in the `data` object containing the timing of the measure
+Visit variable name
 
-**default:** `'VISITN'`
+**default:** `"VISIT"`
 
-
-
-### time_settings.label
+## settings.time_settings.label
 `string`
 
-x-axis label
+Visit variable label
 
-**default:**  `'Visit Number'`
+**default:** `"Visit"`
 
-
-
-### time_settings.order
+## settings.time_settings.order_col
 `string`
 
-x-axis order
+Visit ordering variable name
 
-**default:** `null` (Webcharts will attempt to sort `time_settings.value_col` appropriately)
+**default:** `"VISITNUM"`
 
+## settings.time_settings.order
+`array`
 
+Visit order
 
-### time_settings.rotate_tick_labels
+**default:** none
+
+## settings.time_settings.rotate_tick_labels
 `boolean`
 
-rotate x-axis tick labels 45°?
+Rotate tick labels 45 degrees?
 
-**default:** `false`
+**default:** `"true"`
 
-
-
-### time_settings.vertical_space
+## settings.time_settings.vertical_space
 `number`
 
-vertical offset to from bottom of chart to create space for rotated tick labels
+Rotated tick label spacing
 
-**default:** `0`
-
-
+**default:** `"100"`
 
 
 
-## config.measure_col
+# settings.measure_col
 `string`
 
-field in the `data` object containing the name of the outcome (example values: 'Temperature', 'Red blood cell count', 'Sodium')
+measure variable name
 
 **default:** `"TEST"`
 
 
 
-
-
-## config.value_col
-`character`
-
-field in the `data` object containing numeric results; non-numeric values found in the data are removed with a notification thrown to the log
-
-**default:** `"STRESN"`
-
-
-
-
-
-## config.unit_col
+# settings.unit_col
 `string`
 
-field in the `data` object containing the units for the values specified in `config.measure_col` (example values: '°C', 'x10¹²/L', 'mmol/L')
+measure unit variable name
 
 **default:** `"STRESU"`
 
 
 
-
-
-## config.start_value
+# settings.value_col
 `string`
 
-value of `config.measure_col` to be rendered in the histogram and shown in the measures control when the page loads
+result variable name
 
-**default:** `null` (first value in data)
-
-
+**default:** `"STRESN"`
 
 
 
-## config.groups
+# settings.normal_col_low
+`string`
+
+LLN variable name
+
+**default:** `"STNRLO"`
+
+
+
+# settings.normal_col_high
+`string`
+
+ULN variable name
+
+**default:** `"STNRHI"`
+
+
+
+# settings.start_value
+`string`
+
+value of measure to display initially
+
+**default:** none
+
+
+
+# settings.filters
 `array`
 
-array of objects specifying fields in the data by which to stratify the chart
+an array of filter variables and associated metadata
 
+**default:** none
 
-
-### groups[].value_col
+#j# settings.filters[].value_col
 `string`
 
-field in the `data` object containing a discrete set of values by which to stratify the chart
+Variable name
 
-**default:** `'NONE'`
-
-
-
-### groups[].label
+#j# settings.filters[].label
 `string`
 
-group label
-
-**default:** `'None'`
+Variable label
 
 
 
-
-
-## config.filters
+# settings.groups
 `array`
 
-array of objects defining categorical data filters to be included with the histogram
+an array of grouping variables and associated metadata
 
-**default:** `null`
+**default:** none
 
+#j# settings.groups[].value_col
+`string`
 
+Variable name
 
+#j# settings.groups[].label
+`string`
 
-### filters[].value_col
-`character`
-
-field in the `data` object to be used for the filter; all values treated as categorical
-
-
-
-
-### filters[].label
-`character`
-
-filter label
+Variable label
 
 
 
-
-
-## config.boxplots
+# settings.boxplots
 `boolean`
 
-display box plots?
+controls initial display of box plots
 
-**default:** `true`
-
-
+**default:** `"true"`
 
 
 
-## config.violins
+# settings.violins
 `boolean`
 
-display violin plots?
+controls initial display of violin plots
 
-**default:** `false`
-
-
+**default:** none
 
 
 
-## config.missingValues
+# settings.missingValues
 `array`
 
-array of values for the `config.value_col` field in the `data` object that should be parsed as missing when rendering the chart
+an array of strings that identify missing values in both the measure and result variables
 
-**default:** `['', 'NA', 'N/A']`
-
-
+**default:** ["", "NA", "N/A"]
 
 
+
+# settings.visits_without_data
+`boolean`
+
+controls display of visits without data for the current measure
+
+**default:** none
+
+
+
+# settings.unscheduled_visits
+`boolean`
+
+controls display of unscheduled visits
+
+**default:** none
+
+
+
+# settings.unscheduled_visit_pattern
+`string`
+
+a regular expression that identifies unscheduled visits
+
+**default:** `"/unscheduled|early termination/i"`
+
+
+
+# settings.unscheduled_visits_values
+`array`
+
+an array of strings that identify unscheduled visits; overrides unscheduled_visit_pattern
+
+**default:** none
 
 
 
