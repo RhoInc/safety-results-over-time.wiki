@@ -217,10 +217,11 @@ an array of strings that identify unscheduled visits; overrides unscheduled_visi
 **default:** none
 
 # Webcharts-specific settings
-The sections below describe each Webcharts setting as of version 2.2.0.
+The object below contains each Webcharts setting as of version 2.2.0.
 
 ```
-{    x: {
+{
+    x: {
         column: null, // set in syncSettings()
         type: 'ordinal',
         label: null,
