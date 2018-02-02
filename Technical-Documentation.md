@@ -9,8 +9,11 @@ The chart can be configured to have any number of data filters. Each specified f
 ## Total Participants Shown
 Displayed under the header, this statement provides the total number of participants in the data set in integers as well as the percentage of participants shown to one decimal place. In the default view, all participant data is included in the chart, or 100%, unless the project team requests otherwise. When filters are used, the data shown in the histogram is manipulated and the number of participant records shown at the top of the page may increase or decrease, depending on the variable selected. 
 	
-## Change y-axis
-The chart contains a toggle that controls the display of the y-axis. Users can either view the y-axis data on a linear scale or a logarithmic scale. The y-axis displays the measure value at a given data point and manipulating it changes the scale associated with the reported measure values. Either linear or log can be chosen for a given measure, but the chart default is to show the y-axis on a linear scale.
+## Set Y-axis Limits
+Users are able to adjust the lower limit of the y-axis by manipulating the input within the Lower Limit box. Users are able to adjust the upper limit of the y-axis by manipulating the input within the Upper Limit box. Each limit box has up and down arrows to adjust the value of the box by 1. Users can select an arrow to change the input or delete the current value in the box and type in a new value. When typing in a value, users must click outside of the box to apply the changes. When a user manipulates a y-axis limit, the y-axis on the chart below the controls will reflect the change.
+
+## Reset Y-axis limits
+Users can change the upper and lower y-axis limits back to the default values for a measure by selecting the "Reset Limits" button. Pressing the button will erase the current values in the upper and lower limit boxes and replace them with defaults. The chart below will also reflect the changes and will show the default axes.
 	
 ## View Visits Without Data
 Users can select the checkbox to view visits that do not contain data. Checking the box will show a timepoint for the visit. Unchecking the checkbox will hide the timepoint for visits without data; visits without data are hidden on default.
