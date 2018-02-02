@@ -14,8 +14,11 @@ Displayed under the header, this statement provides the total number of particip
 ### Change y-axis
 The chart contains a toggle that controls the display of the y-axis. Users can either view the y-axis data on a linear scale or a logarithmic scale. The y-axis displays the measure value at a given data point and manipulating it changes the scale associated with the reported measure values. Either linear or log can be chosen for a given measure, but the chart default is to show the y-axis on a linear scale.
 	
-### Hide visits with no data
-The chart contains a toggle that controls the ability to show or hide visits with no data for a given measure. Users can opt to see visits that have associated data or opt to view all visits within a study. The default is set to hide visits without associated data.
+### View Visits Without Data
+Users can select the checkbox to view visits that do not contain data. Checking the box will show a timepoint for the visit. Unchecking the checkbox will hide the timepoint for visits without data; visits without data are hidden on default.
+
+### View Unscheduled Visits
+Users can select the checkbox to view data that is not associated with a scheduled visit. Checking the box will show a timepoint for the unscheduled visit and its associated data. Unselecting the checkbox will hide the unscheduled visit timepoint and its data; unscheduled visits are hidden on default.
 	
 ### Box and Whisker Plots
 The chart includes box and whisker plots to show the data distribution for a given measure. These plots show the data distribution for a data measure and can be added to the chart by clicking the box to the right of the Box plots text located above the chart. To take the plots away, the user can uncheck the box by clicking in it again. The box is checked by default, so the box and whisker plots appear when the chart is rendered.
@@ -25,8 +28,10 @@ The chart includes violin plots to show the data distribution for a given measur
 
 ## Regression Tests
 - Confirm that the filters are working as expected (Measure, Group): selecting a variable changes the plot values. Customize the chart to add the Group filter: {"groups":["SEX","RACE"]}
-- Confirm that "Hide visits with no data" can be turned off so that visits with no data are shown in the chart when "no" is selected
-- Confirm that "Hide visits with no data" can be turned on and removes the visits with no data when "yes" is selected
+- Confirm that checking the "Visits without data" checkbox shows a timepoint for visits with no associated data points
+- Confirm that unchecking the "Visits without data" checkbox hides the timepoint for visits with no associated data points
+- Confirm that checking the "Unscheduled visits" checkbox shows a timepont for unscheduled visits and their associated data
+- Confirm that unchecking the "Unscheduled visits" checkbox hides the timepoint for unscheduled visits and their associated data 
 - Confirm that selecting the violin plot option causes violin plots to appear around the data ranges
 - Confirm that selecting the box plot option causes box plots to appear around the data ranges
 - Confirm that the # of enrolled/randomized participants is visible at the top of the page
