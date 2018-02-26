@@ -28,6 +28,7 @@ The chart includes box and whisker plots to show the data distribution for a giv
 The chart includes violin plots to show the data distribution for a given measure. These plots show the data distribution for a data measure and can be added to the chart by clicking the box to the right of the Violin plots text located above the chart. To take the plots away, the user can uncheck the box by clicking in it again. The box is not checked by default, so the violin plots do not appear when the chart is rendered.
 
 # Regression Tests
+- Confirm that the number and percentage of participants is displayed
 - Confirm that the filters are working as expected (Measure, Group): selecting a variable changes the plot values. Customize the chart to add the Group filter: {"groups":["SEX","RACE"]}
 - Confirm that checking the "Visits without data" checkbox shows a timepoint for visits with no associated data points
 - Confirm that unchecking the "Visits without data" checkbox hides the timepoint for visits with no associated data points
