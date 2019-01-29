@@ -30,14 +30,28 @@ The chart includes violin plots to show the data distribution for a given measur
 # Regression Tests
 - Confirm that the number and percentage of participants is displayed
 - Confirm that the filters are working as expected (Measure, Group): selecting a variable changes the plot values. Customize the chart to add the Group filter: {"groups":["SEX","RACE"]}
+- Confirm that when a grouping is selected, the order of box/violin plots for each x-axis value match the group order in the legend.
 - Confirm that checking the "Visits without data" checkbox shows a timepoint for visits with no associated data points
 - Confirm that unchecking the "Visits without data" checkbox hides the timepoint for visits with no associated data points
 - Confirm that checking the "Unscheduled visits" checkbox shows a timepont for unscheduled visits and their associated data
 - Confirm that unchecking the "Unscheduled visits" checkbox hides the timepoint for unscheduled visits and their associated data 
 - Confirm that selecting the violin plot option causes violin plots to appear around the data ranges
 - Confirm that selecting the box plot option causes box plots to appear around the data ranges
+- Confirm that checking the Outliers checkbox causes results outside the 5th and 9th percentiles (i.e. results outside the horizontal lines of box plots) to be displayed in the chart.
+- Confirm that Outlier points are clearly visible in the chart, even with Violin plots selected and that hovering on an outlier causes it to expand.
+- Confirm that unchecking the Outliers checkbox hides the outliers from the chart.
 - Confirm that the # of enrolled/randomized participants is visible at the top of the page
-- Confirm that hovering over a plot displays information about the data (N, Min, Median, etc.)
+- Confirm that hovering over a plot displays a tooltip with information about the data (N, Min, Median, etc.). Verify that 
+Min and Max have the lowest precision; 5th %, Q1, Median, Q3, 95th %, and Mean have precision to one more decimal place than the lowest precision; and StDev has precision to two more decimal places than the lowest precision.
 - Confirm that typing in a number into either the lower limit or upper limit control updates the y-axis domain accordingly.
 - Confirm that the lower limit cannot be equal to or greater than the upper limit and the upper limit cannot be equal to or less than the lower limit. Entering this condition should cause the limits to flip automatically and always have the larger limit as the Upper Limit.
+- Confirm that a Scale radio control appears next to the y-axis limit controls with two options, linear and log, and that selecting either radio button updates the scale of the y-axis updates as expected.
+- Confirm that Y-axis tick labels do not overlap for any measure plotted on a log scale.
 - Confirm that the Reset Limits button resets the y-axis to the minimum and maximum values in the data.
+- Confirm that the unit value for a given measure is appended to the measure in the Measure dropdown and in the y-axis label.
+- Confirm that you can update the Unit (setting: unit_col) to a nonexistent variable name in CAT and re-render the chart, where the chart should behave identically, except units are not appended to the options in the Measures filter, or to the y-axis label.
+- Confirm that you can update the start_value setting for a Measure to have the Measure dropdown default to displaying a measure that is not the first one alphabetically in the list.
+- Confirm that you can update the start_value setting for a Measure to have a non-existent Measure and chart will handle it and display an existing measure by default instead. Verify that a warning is written to the console explaining that the specified measure does not exist.
+- Confirm that you can specify a group variable (ARM, SEX, etc.) as well as a group label (Treatment Group, Sex, etc.) in CAT and that the group labels, and not the group variable names) appear in the Group dropdown, as well as in the legend label.
+- Confirm that adding a non-existant group variable/label gets handled by the chart and the group label/name is not actually displayed in the Group dropdown.
+- Confirm that group-by labels corresponding to duplicate group-by variables do not appear in the group-by dropdown, even if the labels differ.
