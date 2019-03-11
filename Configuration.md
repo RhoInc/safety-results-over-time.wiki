@@ -3,12 +3,12 @@ The most straightforward way to customize the Safety Results Over Time is by usi
 In addition to the standard Webcharts settings several custom settings not available in the base Webcharts library have been added to the Safety Results Over Time to facilitate data mapping and other custom functionality. These custom settings are described in detail below. All defaults can be overwritten by users.
 
 # Renderer-specific settings
-The sections below describe each safety-results-over-time setting as of version 2.2.0.
+The sections below describe each safety-results-over-time setting as of version 2.3.1.
 
 ## settings.id_col
 `string`
 
-unique identifier variable name
+name of variable that captures unique identifier of participant
 
 **default:** `"USUBJID"`
 
@@ -22,42 +22,42 @@ visit metadata
 ### settings.time_settings.value_col
 `string`
 
-undefined
+name of variable that captures visit name
 
 **default:** `"VISIT"`
 
 ### settings.time_settings.label
 `string`
 
-undefined
+Visit variable label
 
 **default:** `"Visit"`
 
 ### settings.time_settings.order_col
 `string`
 
-undefined
+name of variable that captures visit order
 
 **default:** `"VISITNUM"`
 
 ### settings.time_settings.order
 `array`
 
-undefined
+Visit order
 
 **default:** none
 
 ### settings.time_settings.rotate_tick_labels
 `boolean`
 
-undefined
+Rotate tick labels 45 degrees?
 
 **default:** `true`
 
 ### settings.time_settings.vertical_space
 `number`
 
-undefined
+Rotated tick label spacing
 
 **default:** `100`
 
@@ -66,7 +66,7 @@ undefined
 ## settings.measure_col
 `string`
 
-measure variable name
+name of variable that captures measure name
 
 **default:** `"TEST"`
 
@@ -75,7 +75,7 @@ measure variable name
 ## settings.unit_col
 `string`
 
-measure unit variable name
+name of variable that captures measure unit
 
 **default:** `"STRESU"`
 
@@ -84,7 +84,7 @@ measure unit variable name
 ## settings.value_col
 `string`
 
-result variable name
+name of variable that captures measure result
 
 **default:** `"STRESN"`
 
@@ -93,7 +93,7 @@ result variable name
 ## settings.normal_col_low
 `string`
 
-LLN variable name
+name of variable that captures LLN of measure
 
 **default:** `"STNRLO"`
 
@@ -102,7 +102,7 @@ LLN variable name
 ## settings.normal_col_high
 `string`
 
-ULN variable name
+name of variable that captures ULN of measure
 
 **default:** `"STNRHI"`
 
@@ -127,14 +127,14 @@ an array of filter variables and associated metadata
 ### settings.filters[].value_col
 `string`
 
-undefined
+Variable name
 
 **default:** none
 
 ### settings.filters[].label
 `string`
 
-undefined
+Variable label
 
 **default:** none
 
@@ -150,14 +150,23 @@ an array of grouping variables and associated metadata
 ### settings.groups[].value_col
 `string`
 
-undefined
+Variable name
 
 **default:** none
 
 ### settings.groups[].label
 `string`
 
-undefined
+Variable label
+
+**default:** none
+
+
+
+## settings.color_by
+`string`
+
+grouping variable; defaults to first item in `groups` setting; set to `'srot_none'` to display chart without grouping on initialization
 
 **default:** none
 
@@ -167,6 +176,15 @@ undefined
 `boolean`
 
 controls initial display of box plots
+
+**default:** `true`
+
+
+
+## settings.outliers
+`boolean`
+
+controls initial display of outliers outside the 5th and 95th percentiles
 
 **default:** `true`
 
@@ -217,7 +235,7 @@ a regular expression that identifies unscheduled visits
 
 
 
-## settings.unscheduled_visits_values
+## settings.unscheduled_visit_values
 `array`
 
 an array of strings that identify unscheduled visits; overrides unscheduled_visit_pattern
@@ -225,43 +243,77 @@ an array of strings that identify unscheduled visits; overrides unscheduled_visi
 **default:** none
 
 # Webcharts settings
-The object below contains each Webcharts setting as of version 2.2.0.
+The object below contains Webcharts settings as of version 2.3.1 of the Safety Results Over Time.
 
 ```
 {
-    x: {
-        column: null, // set in syncSettings()
-        type: 'ordinal',
-        label: null,
-        behavior: 'flex',
-        sort: 'alphabetical-ascending',
-        tickAttr: null
+    "x": {
+        "column": null,
+        "type": "ordinal",
+        "label": null,
+        "behavior": "flex",
+        "sort": "alphabetical-ascending",
+        "tickAttr": null
     },
-    y: {
-        column: null, // set in syncSettings()
-        type: 'linear',
-        label: null,
-        behavior: 'flex',
-        stat: 'mean',
-        format: '0.2f'
+    "y": {
+        "column": null,
+        "type": "linear",
+        "label": null,
+        "behavior": "flex",
+        "stat": "mean",
+        "format": null
     },
-    marks: [
+    "marks": [
         {
-            type: 'line',
-            per: null, // set in syncSettings()
-            attributes: {
-                'stroke-width': 2,
-                'stroke-opacity': 1,
-                display: 'none'
+            "type": "line",
+            "per": null,
+            "attributes": {
+                "stroke-width": 2,
+                "stroke-opacity": 1,
+                "display": "none"
             }
+        },
+        {
+            "type": "circle",
+            "per": null,
+            "attributes": {
+                "stroke": "black",
+                "stroke-opacity": 0,
+                "fill-opacity": 0
+            },
+            "values": {
+                "srot_outlier": [
+                    true
+                ]
+            },
+            "radius": null,
+            "tooltip": null,
+            "hidden": true
+        },
+        {
+            "type": "circle",
+            "per": null,
+            "attributes": {
+                "stroke": "black",
+                "stroke-opacity": 1,
+                "fill-opacity": 1
+            },
+            "values": {
+                "srot_outlier": [
+                    true
+                ]
+            },
+            "radius": 1.75,
+            "tooltip": null,
+            "hidden": false
         }
     ],
-    legend: {
-        mark: 'square'
+    "legend": {
+        "mark": "square"
     },
-    color_by: null, // set in syncSettings()
-    resizable: true,
-    gridlines: 'y',
-    aspect: 3
+    "color_by": null,
+    "resizable": true,
+    "gridlines": "y",
+    "aspect": 3
 }
 ```
